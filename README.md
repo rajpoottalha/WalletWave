@@ -11,6 +11,7 @@ A clean, modern Flutter expense tracker dashboard built with Material 3. It disp
 
 ## 📁 Project Structure
 
+```text
 lib/
 ├── main.dart
 ├── models/
@@ -22,3 +23,44 @@ lib/
 │   └── transaction_tile.dart
 └── screens/
     └── dashboard_screen.dart
+```
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material 3
+- Intl package
+
+## 🚀 Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/rajpoottalha/WalletWave.git
+```
+
+**2. Navigate to the project**
+
+```bash
+cd WalletWave
+```
+
+**3. Install dependencies**
+
+```bash
+flutter pub get
+```
+
+**4. Run the application**
+
+```bash
+flutter run
+```
+
+
+## 👨‍💻 Author
+
+**Muhammad Talha Ashfaq**
+
+Flutter Developer
